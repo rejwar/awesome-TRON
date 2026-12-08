@@ -19,6 +19,7 @@ Pull requests are welcome!
 - [Wikipedia](https://en.wikipedia.org/wiki/TRON_(cryptocurrency))
 - [TRON beginner guide](https://coincentral.com/trx-beginners-guide/)
 - [How does TRON works?](https://www.youtube.com/watch?v=AL4jIdZN-dE)
+- [TRON Energy and Bandwidth for USDT transfers (TronixRent)](https://tronix.rent/tron-bandwidth-usdt-transfer)
 
 
 ## Gateways
